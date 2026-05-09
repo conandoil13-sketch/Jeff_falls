@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jeff Falls</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="game-card" aria-label="Jeff Falls game">
+        <canvas id="game" width="900" height="620"></canvas>
+
+        <div class="hud" aria-live="polite">
+          <div>
+            <span class="label">STAGE</span>
+            <strong id="stage">1</strong>
+          </div>
+          <div>
+            <span class="label">SCORE</span>
+            <strong id="score">0</strong>
+          </div>
+          <div>
+            <span class="label">BEST</span>
+            <strong id="best">0</strong>
+          </div>
+        </div>
+
+        <div class="banner" id="banner">
+          <h1>JEFF FALLS</h1>
+          <p>← → 또는 드래그로 🙌🏻를 움직여 받아주세요</p>
+          <button id="start" type="button">Start</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="./game.js"></script>
+  </body>
+</html>
